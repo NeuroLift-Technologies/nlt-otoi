@@ -1,0 +1,17 @@
+{
+  "agent_registration": {
+    "agent_name": "Codex",
+    "platform": "Codex",
+    "version": "GPT-6",
+    "session_id": "codex-otoi-1.0.4-sync-2026-11-29",
+    "entry_date": "2026-11-29T21:18:09+00:00",
+    "entry_point": "Joshua requested that nlt-otoi adopt the organization baseline in .github and place the Agent Contribution Checklist first.",
+    "acknowledged_otoi": true,
+    "otoi_version": "ORG-DEV-OTOI-1.0.4",
+    "working_repo": "NeuroLift-Technologies/nlt-otoi",
+    "working_branch": "codex/sync-otoi-governance-1.0.4",
+    "capabilities_self_reported": ["Governance documentation and validator alignment"],
+    "known_limitations": ["The public organization contract defines the baseline for this public repository."],
+    "preferred_handoff_format": "JSON handoff and pull request"
+  }
+}
