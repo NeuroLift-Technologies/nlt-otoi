@@ -1,0 +1,24 @@
+{
+  "handoff_record": {
+    "session_id": "codex-otoi-readme-2026-11-29",
+    "agent_name": "Codex",
+    "date": "2026-11-29",
+    "otoi_version": "ORG-DEV-OTOI-1.0.2",
+    "repo": "NeuroLift-Technologies/nlt-otoi",
+    "branch": "codex/clarify-otoi-readme",
+    "work_completed": [
+      "Removed the redundant What is OTOI section and added Joshua's Relationship to TOI text to the root README.",
+      "Simplified the install commands and updated the TypeScript quick start to demonstrate the public honor and propagate APIs."
+    ],
+    "work_in_progress": ["README update ready for pull request review."],
+    "blockers": [],
+    "decisions_made": ["Simplified the Python install command for consistency after confirming PyPI declares nlt-toi as a direct dependency."],
+    "decisions_pending": [],
+    "escalations": [],
+    "next_agent_notes": "The dependency direction and package installation behavior were checked against the package manifests and published registry metadata.",
+    "files_modified": ["README.md", "docs/active-threads.md", "docs/agent-log/registrations/2026-11-29-codex-otoi-readme.json", "docs/agent-log/handoffs/2026-11-29-codex-otoi-readme.json"],
+    "tests_run": ["Fresh npm installation of only @neurolift-technologies/otoi@1.2.0 and execution of the TypeScript quick-start example as Node ESM with a synthetic TOI.", "Governance validator passed all 29 checks.", "Git whitespace and README section checks."],
+    "tests_passing": true,
+    "pr_url": null
+  }
+}

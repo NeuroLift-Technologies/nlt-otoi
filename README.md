@@ -47,6 +47,14 @@ The TOI/OTOI Framework forms the governance foundation of the Solidarity Framewo
 
 Open framework for human-controlled AI collaboration. The layer that makes TOI actionable. In single-agent contexts, OTOI operationalizes the user's TOI. In multi-agent contexts, OTOI orchestrates how that TOI is honored across agents, tools, memory, handoffs, and escalation.
 
+### Relationship to TOI
+
+OTOI consumes the canonical [TOI package](https://github.com/NeuroLift-Technologies/nlt-toi) for document parsing, schema validation, canonicalization and cryptographic verification.
+
+TOI is a direct dependency of OTOI and is automatically installed during package installation. A separate TOI installation is not required.
+
+The dependency is unidirectional: OTOI depends on TOI; TOI does not depend on OTOI.
+
 ---
 
 ### 📦 Published Packages
@@ -68,31 +76,31 @@ Both packages implement the same API surface:
 ### Quick Start — TypeScript / Node.js
 
 ```bash
-npm install @neurolift-technologies/otoi @neurolift-technologies/toi
+npm install @neurolift-technologies/otoi
 ```
 
+With a personal `user.toi` in your working directory, use an OTOI charter to resolve the agent's effective preferences.
+
 ```typescript
-import { parseTOI, honorTOI, createOrchestrator } from '@neurolift-technologies/otoi';
-import { TOISchema } from '@neurolift-technologies/toi';
+import { readFile } from 'node:fs/promises';
+import { honor, propagate } from '@neurolift-technologies/otoi';
 
-// Parse and validate a user's TOI
-const toi = parseTOI(await fs.readFile('user.toi', 'utf-8'));
+const charter = {
+  $otoi: '1.0.0',
+  agents: [{ id: 'assistant-1' }],
+  toi_sources: [{ tier: 'personal', uri: 'user.toi' }],
+};
 
-// Honor the TOI in a single-agent context
-const honored = honorTOI(toi, { agentId: 'assistant-1', role: 'companion' });
-
-// Multi-agent orchestration
-const orchestrator = createOrchestrator({
-  agents: [{ id: 'agent-a', role: 'planner' }, { id: 'agent-b', role: 'executor' }],
-  sharedTOI: toi,
+const policy = await honor(charter, {
+  loadSource: (uri) => readFile(uri, 'utf8'),
 });
-await orchestrator.run(task);
+const preferences = propagate(policy, 'assistant-1');
 ```
 
 ### Quick Start — Python
 
 ```bash
-pip install nlt-otoi nlt-toi
+pip install nlt-otoi
 ```
 
 ```python
@@ -112,21 +120,6 @@ orchestrator = create_orchestrator(
 )
 await orchestrator.run(task)
 ```
-
----
-
-## 🌟 What is OTOI?
-
-The **OTOI (Orchestrated Terms of Interaction)** framework is an open framework for human-controlled AI collaboration. It provides a structured way to define **Terms of Interaction (TOI)** — user-authored documents that specify how AI systems should behave, respecting cognitive preferences, privacy requirements, and collaboration style.
-
-### Key Principles
-
-- **User-Controlled**: You define exactly how AI should interact with you
-- **Neurodivergent-Friendly**: Built with diverse cognitive needs in mind
-- **Privacy-First**: Your data and preferences stay under your control
-- **Flexible**: Adapt to any workflow or collaboration style
-- **Transparent**: Clear, understandable interaction rules
-- **Portable**: TOI documents work across any OTOI-compliant system
 
 ---
 
