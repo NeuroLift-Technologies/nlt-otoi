@@ -10,6 +10,7 @@ Current work threads and their status for the nlt-otoi repository.
 
 | Thread | Owner | Status | Branch | Description |
 |--------|-------|--------|--------|-------------|
+| Clarify the README's TOI dependency | codex | in progress | `codex/clarify-otoi-readme` | Remove the redundant OTOI overview and verify the OTOI-only install instructions. |
 | otoi consumes the toi APIs | claude | pending review | `ccr-7a1dfdaf-cxo6zh` | npm and Python ports use toi `canonicalize`, `parseToi`, `verifyToi`, `compareTier`, and `TOI_RESERVED_PREFIX` instead of local copies; fixes two leaf-equality bugs. Next action: review [PR #53](https://github.com/NeuroLift-Technologies/nlt-otoi/pull/53) and decide the open escalations listed there (same-tier override, privacy floor). |
 
 ## Completed
