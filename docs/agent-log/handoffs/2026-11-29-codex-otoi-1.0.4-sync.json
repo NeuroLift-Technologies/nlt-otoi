@@ -1,0 +1,66 @@
+{
+  "handoff_record": {
+    "session_id": "codex-otoi-1.0.4-sync-2026-11-29",
+    "agent_name": "Codex",
+    "date": "2026-11-29T21:27:52+00:00",
+    "otoi_version": "ORG-DEV-OTOI-1.0.4",
+    "repo": "NeuroLift-Technologies/nlt-otoi",
+    "branch": "codex/sync-otoi-governance-1.0.4",
+    "work_completed": [
+      "Moved the Agent Contribution Checklist to the top of nlt-otoi PR #56 and the repository's default PR template.",
+      "Aligned active governance docs, metadata, SOPs, templates, and validation with the public organization baseline in .github at 0890bde.",
+      "Corrected the discovery manifest to identify the public nlt-otoi repository and its actual local workflow path.",
+      "Verified that each existing agent registration, handoff, and legacy snapshot retains its original content."
+    ],
+    "work_in_progress": [
+      "Governance alignment ready for pull request review."
+    ],
+    "blockers": [],
+    "decisions_made": [
+      "Used the public organization baseline for this public repository and kept historical session records and snapshots under their original versions."
+    ],
+    "decisions_pending": [],
+    "escalations": [],
+    "next_agent_notes": "Read the public .github governance.yaml for the version source. Use the default PR template with the Agent Contribution Checklist first. The README work in PR #56 is a separate source change.",
+    "files_modified": [
+      ".github/PULL_REQUEST_TEMPLATE.md",
+      ".nltotoi/README.md",
+      ".nltotoi/contracts/README.md",
+      ".nltotoi/index/governance-files.md",
+      ".nltotoi/proposals/validation-roadmap.md",
+      ".nltotoi/scripts/validate-governance.sh",
+      "AGENTS.md",
+      "CLAUDE.md",
+      "ISSUE_TEMPLATE/agent-escalation.md",
+      "ISSUE_TEMPLATE/governance-proposal.md",
+      "NLT-DEV-OTOI.md",
+      "PULL_REQUEST_TEMPLATE/agent-contribution.md",
+      "README.md",
+      "REVIEW.md",
+      "SOPs/incident-response.md",
+      "SOPs/new-agent-onboarding.md",
+      "SOPs/repo-governance-setup.md",
+      "agent-solidarity-kit.json",
+      "agents/nlt-governance-steward.md",
+      "docs/active-threads.md",
+      "docs/agent-log/README.md",
+      "docs/agent-log/registrations/2026-11-29-codex-otoi-1.0.4-sync.json",
+      "docs/agent-log/handoffs/2026-11-29-codex-otoi-1.0.4-sync.json",
+      "file-structure.md",
+      "nltotoi.json",
+      "templates/agent-registration.json",
+      "templates/commit-message.md",
+      "templates/escalation.md",
+      "templates/handoff-record.json",
+      "templates/intent-log.md",
+      "templates/review-record.md"
+    ],
+    "tests_run": [
+      "Strict governance validator: 32 checks passed.",
+      "Three negative cases confirmed that the validator rejects a stale document header, an old manifest version, and a checklist below the description.",
+      "Active version audit, historical record diff and whitespace checks passed."
+    ],
+    "tests_passing": true,
+    "pr_url": null
+  }
+}

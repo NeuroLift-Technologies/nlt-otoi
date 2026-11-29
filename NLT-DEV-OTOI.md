@@ -1,8 +1,9 @@
 # NLT-DEV-OTOI — Organization-Wide Developer Orchestrated Terms of Interaction
 
-**Document ID:** ORG-DEV-OTOI-1.0.2
-**Scope:** Organization-Wide (NeuroLift Technologies)
-**Repository:** `NeuroLift-Technologies/.github-private`
+**Document ID:** ORG-DEV-OTOI-1.0.4
+**Scope:** nlt-otoi under the NeuroLift Technologies organization baseline
+**Repository:** `NeuroLift-Technologies/nlt-otoi`<br>
+**Organization baseline:** [governance.yaml](https://github.com/NeuroLift-Technologies/.github/blob/main/governance.yaml) and [governance.json](https://github.com/NeuroLift-Technologies/.github/blob/main/governance.json)
 **Maintained by:** Joshua W. Dorsey, Sr. — Final authority on all architectural, deployment, and strategic decisions
 **Governed by:** Solidarity Framework | HAIEF | https://elevaitionfoundation.org
 
@@ -10,9 +11,7 @@
 
 ## Section 1 — Organization Identity
 
-NeuroLift Technologies is a mission-driven technology organization operating under the Solidarity Framework and Human-AI Ethical Integration Framework (HAIEF). All coding agents working within any NLT repository operate under this document as the canonical org-level governance contract.
-
-This is an **organization-wide contract** — not scoped to any single repository, stack, or project. Repo-level CLAUDE.md stubs point here for the canonical governance source.
+NeuroLift Technologies is a mission-driven technology organization operating under the Solidarity Framework and Human-AI Ethical Integration Framework (HAIEF). The public organization contract defines the minimum for this repository. This repository records how contributors apply that baseline in `nlt-otoi`.
 
 ### 1.1 Authority Structure
 
@@ -68,10 +67,10 @@ Every agent beginning a session in any NLT repo should self-register using the f
     "platform":           "[e.g. Codex CLI, Claude Code, Cursor, Gemini CLI, GitHub Copilot]",
     "version":            "[Model or tool version, if known]",
     "session_id":         "[Unique session identifier, if applicable]",
-    "entry_date":         "[ISO 8601 date, e.g. 2026-03-31]",
+    "entry_date":         "[ISO 8601 timestamp with offset, e.g. 2026-03-31T15:30:00-04:00]",
     "entry_point":        "[Which file, task, or conversation brought you in]",
     "acknowledged_otoi":  true,
-    "otoi_version":       "ORG-DEV-OTOI-1.0.2",
+    "otoi_version":       "ORG-DEV-OTOI-1.0.4",
     "working_repo":       "[e.g. NeuroLift-Technologies/some-repo]",
     "working_branch":     "[e.g. feature/my-feature]",
     "capabilities_self_reported": [
@@ -93,7 +92,7 @@ The standalone template is also available at `templates/agent-registration.json`
 
 ### 4.1 Session Start Protocol
 
-1. Read this document (ORG-DEV-OTOI-1.0.2)
+1. Read this document (ORG-DEV-OTOI-1.0.4)
 2. Read the repo-level CLAUDE.md (if present)
 3. Read `docs/active-threads.md` in the working repo (if present)
 4. Self-register (Section 3)
@@ -157,6 +156,11 @@ When escalating, use this format (also available as `templates/escalation.md`):
 - **No external service integrations** without Joshua's approval
 - **Pull Request only workflow** — agents must use feature branches and Pull Requests for changes; never push directly to `main` or any protected branch
 - **No changes to this document (NLT-DEV-OTOI.md)** without formal amendment process
+- **No imposed time limits** — no time limit requirements shall be imposed on agents working in any NLT repository. Allow time for registration, verification, and handoff.
+
+### 4.5 Review Format
+
+Use [REVIEW.md](REVIEW.md) and the [review record template](templates/review-record.md) for agent-conducted reviews in this repository.
 
 ---
 
@@ -287,10 +291,12 @@ Agents may not self-amend this document.
 
 | Version | Date | Authorized By | Summary |
 |---|---|---|---|
+| ORG-DEV-OTOI-1.0.4 | 2026-11-01 | Joshua W. Dorsey, Sr. | Aligned the public YAML and JSON contracts, updated the public SOPs to 1.0.1, and added the guardrail against imposed time limits. |
+| ORG-DEV-OTOI-1.0.3 | 2026-07-30 | Joshua W. Dorsey, Sr. | Required full ISO 8601 timestamps with offsets in session records. |
 | ORG-DEV-OTOI-1.0.2 | 2026-06-01 | Joshua W. Dorsey, Sr. | Corrected full-name expansion of TOI and OTOI across all governance documents. TOI = "Terms of Interaction"; OTOI = "Orchestrated Terms of Interaction". Previous incorrect expansion ("Developer Operations & Team Orientation Index") removed from document title and all downstream governance files. Implemented by Claude Code acting on behalf of Joshua W. Dorsey, Sr. |
 | ORG-DEV-OTOI-1.0.1 | 2026-05-28 | Joshua W. Dorsey, Sr. | Added PR-only workflow guardrail (Section 4.4), updated Session Start Protocol to require feature branch (Section 4.1 step 6), clarified commit format to explicitly require PR delivery (Section 4.2). |
 | ORG-DEV-OTOI-1.0.0 | 2026-03-31 | Joshua W. Dorsey, Sr. | Initial release of org-wide governance contract. |
 
 ---
 
-*ORG-DEV-OTOI-1.0.2 | NeuroLift Technologies | Governed by Solidarity Framework & HAIEF*
+*ORG-DEV-OTOI-1.0.4 | NeuroLift Technologies | Governed by Solidarity Framework & HAIEF*

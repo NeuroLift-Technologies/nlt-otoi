@@ -1,12 +1,12 @@
 {
-  "nltotoi_version": "1.0.2",
-  "document_id": "ORG-DEV-OTOI-1.0.2",
+  "nltotoi_version": "1.0.4",
+  "document_id": "ORG-DEV-OTOI-1.0.4",
   "repository": {
-    "name": "NeuroLift-Technologies/.github-private",
-    "purpose": "Internal coding agent governance — TOI-OTOI operational contracts",
+    "name": "NeuroLift-Technologies/nlt-otoi",
+    "purpose": "Open OTOI reference implementations and repository governance",
     "mode": "production",
-    "visibility": "private",
-    "audience": "internal-coding-agents"
+    "visibility": "public",
+    "audience": "contributors"
   },
   "canonical_contract": "NLT-DEV-OTOI.md",
   "agents_gateway": "AGENTS.md",
@@ -32,10 +32,11 @@
     "ISSUE_TEMPLATE/agent-escalation.md",
     "ISSUE_TEMPLATE/governance-proposal.md",
     "PULL_REQUEST_TEMPLATE/agent-contribution.md",
-    "workflows/validate-governance.yml",
+    ".github/workflows/validate-governance.yml",
     "SOPs/new-agent-onboarding.md",
     "SOPs/repo-governance-setup.md",
-    "SOPs/incident-response.md"
+    "SOPs/incident-response.md",
+    ".github/PULL_REQUEST_TEMPLATE.md"
   ],
   "authority": {
     "final_decision_maker": "Joshua W. Dorsey, Sr.",
@@ -51,6 +52,6 @@
   "metadata": {
     "created": "2026-03-31",
     "version": "1.0.0",
-    "last_updated": "2026-04-04"
+    "last_updated": "2026-11-29"
   }
 }

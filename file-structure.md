@@ -194,6 +194,8 @@ Drop this `CLAUDE.md` in each repo root:
 ```markdown
 # CLAUDE.md — [REPO NAME]
 
+> Historical organization bootstrap plan. The current public baseline is [ORG-DEV-OTOI-1.0.4](https://github.com/NeuroLift-Technologies/.github/blob/main/governance.yaml). See [AGENTS.md](AGENTS.md) for current repository guidance.
+
 You are working in a NeuroLift Technologies repository.
 
 **Mandatory reading (in order):**
