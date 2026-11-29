@@ -128,6 +128,7 @@ required_files=(
   "ISSUE_TEMPLATE/agent-escalation.md"
   "ISSUE_TEMPLATE/governance-proposal.md"
   "PULL_REQUEST_TEMPLATE/agent-contribution.md"
+  ".github/PULL_REQUEST_TEMPLATE.md"
   ".github/workflows/validate-governance.yml"
   "SOPs/new-agent-onboarding.md"
   "SOPs/repo-governance-setup.md"
@@ -142,15 +143,24 @@ echo ""
 
 # --- Content Checks ---
 echo "[ Content Validation ]"
-check_content "NLT-DEV-OTOI.md"  "ORG-DEV-OTOI-1.0.2"           "Document ID"
+check_content "NLT-DEV-OTOI.md"  '^\*\*Document ID:\*\* ORG-DEV-OTOI-1\.0\.4$' "Document ID"
 check_content "NLT-DEV-OTOI.md"  "Joshua W. Dorsey"              "Authority marker"
 check_content "NLT-DEV-OTOI.md"  "Solidarity Framework"          "Solidarity Framework reference"
 check_content "NLT-DEV-OTOI.md"  "HAIEF"                         "HAIEF reference"
 check_content "AGENTS.md"        "NLT-DEV-OTOI.md"               "OTOI reference in AGENTS.md"
-check_content "AGENTS.md"        "ORG-DEV-OTOI-1.0.2"            "Document ID in AGENTS.md"
-check_content "nltotoi.json"     "NeuroLift-Technologies/.github-private" "Repository name in manifest"
-check_content "nltotoi.json"     "ORG-DEV-OTOI-1.0.2"            "Document ID in manifest"
+check_content "AGENTS.md"        "ORG-DEV-OTOI-1.0.4"            "Document ID in AGENTS.md"
+check_content "nltotoi.json"     "NeuroLift-Technologies/nlt-otoi" "Repository name in manifest"
+check_content "nltotoi.json"     '"document_id"[[:space:]]*:[[:space:]]*"ORG-DEV-OTOI-1\.0\.4"' "Document ID in manifest"
+check_content "nltotoi.json"     '"nltotoi_version"[[:space:]]*:[[:space:]]*"1\.0\.4"' "Governance version in manifest"
 check_content "nltotoi.json"     "NLT-DEV-OTOI.md"               "Canonical contract path in manifest"
+
+if [[ "$(head -n 1 "${REPO_ROOT}/.github/PULL_REQUEST_TEMPLATE.md")" == "## Agent Contribution Checklist" ]]; then
+  echo "  ✅ CONTENT OK: Agent Contribution Checklist is first in the default PR template"
+  ((PASS++)) || true
+else
+  echo "  ❌ CONTENT MISSING: Agent Contribution Checklist must come first in the default PR template"
+  ((FAIL++)) || true
+fi
 
 echo ""
 

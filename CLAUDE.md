@@ -567,32 +567,7 @@ Improves accessibility of code samples with more detailed comments.
 5. **Update documentation**: Keep docs in sync with code changes
 6. **Consider accessibility**: Note any accessibility implications
 
-**PR Template**:
-
-```markdown
-## Summary
-[Brief description of changes]
-
-## Motivation
-[Why this change is needed]
-
-## Changes Made
-- Change 1
-- Change 2
-- Change 3
-
-## Testing
-[How changes were tested]
-
-## Documentation
-[Documentation updates included]
-
-## Accessibility Considerations
-[Any accessibility impacts or improvements]
-
-## Related Issues
-Closes #XX
-```
+Use the [repository PR template](.github/PULL_REQUEST_TEMPLATE.md). Start the description with the [Agent Contribution Checklist](PULL_REQUEST_TEMPLATE/agent-contribution.md).
 
 ---
 
@@ -1025,5 +1000,5 @@ Thank you for being part of this mission.
    https://github.com/NeuroLift-Technologies/.github/blob/main/governance/AGENTS.md
 3. Active threads: docs/active-threads.md
 
-**OTOI Version:** ORG-DEV-OTOI-1.0.2
+**OTOI Version:** [ORG-DEV-OTOI-1.0.4](https://github.com/NeuroLift-Technologies/.github/blob/main/governance.yaml)
 **Final authority:** Joshua W. Dorsey, Sr. Escalate. Do not guess.

@@ -1,25 +1,19 @@
-# AGENTS.md — NeuroLift Technologies Organization-Wide Internal Gateway
+# AGENTS.md — Governance for `nlt-otoi`
 
-> **Internal use only.** This is the private governance gateway for all coding agents operating within NeuroLift Technologies repositories. For public-facing principles, see the public [`NeuroLift-Technologies/.github`](https://github.com/NeuroLift-Technologies/.github) repository.
+> Start with the public [organization contract](https://github.com/NeuroLift-Technologies/.github/blob/main/governance.yaml) (ORG-DEV-OTOI-1.0.4). This guide covers its application in `nlt-otoi`.
 
 ---
 
 ## You Are Here
 
-You are a coding agent operating within the **NeuroLift Technologies** organization. This document is your internal coordination gateway.
+You are a coding agent operating within the **NeuroLift Technologies** organization. This document is the repository's coordination guide.
 
 **Mandatory reading order:**
-1. `NLT-DEV-OTOI.md` — Full org-level coding agent contract (this repo, root level)
+1. `NLT-DEV-OTOI.md` — Repository governance aligned with the public organization contract
 2. Repo-level `CLAUDE.md` — Project-specific context (in the repo you are working in)
 3. `docs/active-threads.md` — Current work state (in the repo you are working in)
 
-> **Can't access `.github-private`?** If links to this repository return 404, key governance
-> docs are mirrored publicly:
-> - NLT-DEV-OTOI.md → https://github.com/NeuroLift-Technologies/.github/blob/main/governance/NLT-DEV-OTOI.md
-> - AGENTS.md → https://github.com/NeuroLift-Technologies/.github/blob/main/governance/AGENTS.md
->
-> Ask your org admin to grant the GitHub App access to `.github-private`. See
-> `docs/troubleshooting/github-app-access.md` in this repo for instructions.
+For reviews, use [REVIEW.md](REVIEW.md). The public [agent guide](https://github.com/NeuroLift-Technologies/.github/blob/main/AGENTS.md) covers organization-wide contributor expectations.
 
 **Final authority:** Joshua W. Dorsey, Sr. Escalate. Do not guess.
 
@@ -32,7 +26,7 @@ The ethical foundation of all NLT work is publicly documented in the **Solidarit
 - Public governance principles: [`NeuroLift-Technologies/.github`](https://github.com/NeuroLift-Technologies/.github)
 - HAIEF reference: https://elevaitionfoundation.org
 
-The principles are public. The operational machinery is in this private repository.
+Follow the organization baseline and the repository guidance in `NLT-DEV-OTOI.md`.
 
 ---
 
@@ -58,6 +52,10 @@ All agent commits must follow:
 
 Types: `feat`, `fix`, `docs`, `refactor`, `chore`, `test`, `ci`
 
+### Pull Requests
+
+Use the [repository PR template](.github/PULL_REQUEST_TEMPLATE.md) and put the [Agent Contribution Checklist](PULL_REQUEST_TEMPLATE/agent-contribution.md) at the top of the description.
+
 ### Escalation Triggers
 
 Escalate to Joshua immediately when:
@@ -82,13 +80,14 @@ These are **non-negotiable**. No exceptions without explicit Joshua approval:
 | No production deployments | Human must explicitly approve all production actions |
 | No credential storage | Never store secrets, tokens, or credentials in code or VCS |
 | No external integrations | Third-party service connections require Joshua's approval |
+| No imposed time limits | Give agents time to complete registration, verification, and handoff |
 | No OTOI self-amendment | This governance doc cannot be changed by agents |
 
 ---
 
-## Internal File Map
+## Repository Governance Files
 
-All files below live in this repository (`NeuroLift-Technologies/.github-private`):
+The governance files below belong to `NeuroLift-Technologies/nlt-otoi`.
 
 ```
 NLT-DEV-OTOI.md                        ← Canonical org-level agent contract
@@ -115,7 +114,7 @@ ISSUE_TEMPLATE/
 PULL_REQUEST_TEMPLATE/
 └── agent-contribution.md              ← Agent PR checklist
 
-workflows/
+.github/workflows/
 └── validate-governance.yml            ← CI: runs validate-governance.sh
 
 SOPs/
@@ -148,4 +147,4 @@ Before ending any significant session:
 
 ---
 
-*Internal governance document — NeuroLift Technologies | ORG-DEV-OTOI-1.0.2*
+*Repository governance guide — NeuroLift Technologies | ORG-DEV-OTOI-1.0.4*

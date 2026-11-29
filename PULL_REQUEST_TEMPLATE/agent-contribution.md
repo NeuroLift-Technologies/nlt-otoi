@@ -2,7 +2,7 @@
 
 **Agent:** [Name / platform]<br>
 **Session:** [Branch / session ID]<br>
-**Governed by:** [Repository contract (ORG-DEV-OTOI-1.0.2)](https://github.com/NeuroLift-Technologies/nlt-otoi/blob/main/NLT-DEV-OTOI.md) and [organization public governance minimum](https://github.com/NeuroLift-Technologies/.github/blob/main/CONTRIBUTING.md)<br>
+**Governed by:** [Repository contract (ORG-DEV-OTOI-1.0.4)](https://github.com/NeuroLift-Technologies/nlt-otoi/blob/main/NLT-DEV-OTOI.md) and [organization public governance minimum](https://github.com/NeuroLift-Technologies/.github/blob/main/governance.yaml)<br>
 **Working repo:** [Repository name]
 
 ---

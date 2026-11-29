@@ -271,7 +271,7 @@ pytest
 ### Governance
 
 This project operates under the **NeuroLift Solidarity Framework**:
-- **OTOI** (ORG-DEV-OTOI-1.0.3) — Agent governance contract
+- **OTOI** (ORG-DEV-OTOI-1.0.4) — Agent governance contract
 - **ASFDK** — Solidarity Framework control plane
 - **RRT Advocate** — Crisis detection & protection
 - **Sleepwalker Protocol** — Continuity & consent management
